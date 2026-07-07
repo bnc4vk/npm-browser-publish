@@ -1,0 +1,4 @@
+interface:
+  display_name: "NPM Browser Publish"
+  short_description: "Publish npm packages with browser 2FA"
+  default_prompt: "Use $npm-browser-publish to publish this npm package with browser-based 2FA."
